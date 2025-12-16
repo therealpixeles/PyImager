@@ -1,2 +1,3 @@
-# PyImager
-A simple python program that uses tkinter and pillow for image manipulation and etc...
+# PyImagerX
+
+An upcoming project for advanced image software.
